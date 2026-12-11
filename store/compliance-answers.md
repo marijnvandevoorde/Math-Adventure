@@ -46,7 +46,8 @@ Expected outcome: PEGI 3 / ESRB Everyone / USK 0.
 - Target age groups: **6–8** and **9–12** (the app is aimed at 6–9).
 - Because children are a target audience, the app enters the **Families
   programme**: it must meet the Families policy (it does — no ads, no data
-  collection, no external links) and needs a privacy policy URL.
+  collection, and its one external link, to its own store page, sits behind a
+  parental gate) and needs a privacy policy URL.
 - Store listing must not contain any call to action aimed at children.
 
 ## Google Play — Government apps / financial features / health
@@ -81,8 +82,9 @@ Additional questions:
 > **Note on "Made for Kids":** opting into the Kids Category is genuinely
 > optional. It gets the app better placement with parents, but it commits you to
 > Apple's stricter kids rules (no third-party analytics or ads — both already
-> true here) and to a parental gate on anything leading outside the app. The app
-> has no outbound links, so it qualifies as-is. If you would rather keep the
+> true here) and to a parental gate on anything leading outside the app. Its only
+> outbound link (the grown-ups' "write a review" button) is behind one, so it
+> qualifies as-is. If you would rather keep the
 > submission simple, leave it off; nothing else changes.
 
 ## App Store — Export compliance

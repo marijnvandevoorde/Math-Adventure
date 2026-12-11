@@ -148,9 +148,11 @@ cd ios && open MathAdventure.xcodeproj          # archive from Xcode
 
 **Review prompt (app builds only).** After the 3rd completed Splitsen round,
 the 🏆 screen shows a small card addressed to grown-ups. "Write a review" opens a
-parental gate (a two-digit × one-digit sum); only a correct answer calls the
-native review API (`SKStoreReviewController` on iOS via the `review` message
-handler, Play In-App Review on Android via `window.AndroidReview`). The card shows
+parental gate (a two-digit × one-digit sum); only a correct answer opens the
+store through a native bridge: the App Store's write-review page on iOS (`review`
+message handler), the Play Store listing on Android (`window.AndroidReview`,
+browser fallback). Not the in-app review APIs: those may silently show nothing,
+which looks broken after "Write a review". The card shows
 at most once per 120 days and 3 times in total, and never again once the gate is
 passed; state lives in `localStorage` (`mathAdventureReview`). Without a native
 bridge (the web build) nothing is shown.

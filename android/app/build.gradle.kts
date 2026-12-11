@@ -61,11 +61,6 @@ android {
     }
 }
 
-dependencies {
-    // Google Play In-App Review: the parent-gated review prompt (see ReviewBridge).
-    implementation("com.google.android.play:review:2.0.2")
-}
-
 /**
  * Copies the PWA build output (../dist) into assets/www so it ships inside the
  * APK/AAB. The destination is git-ignored — ../dist stays the single source of

@@ -1,6 +1,5 @@
 #import "GameViewController.h"
 #import "AppAssetSchemeHandler.h"
-#import <StoreKit/StoreKit.h>
 #import <WebKit/WebKit.h>
 
 /// The web app posts to window.webkit.messageHandlers.review once a grown-up
@@ -110,12 +109,11 @@ static NSString *const kReviewHandler = @"review";
     if (![message.name isEqualToString:kReviewHandler]) return;
     UIWindowScene *scene = self.view.window.windowScene;
     if (scene == nil) return;
-    // AppStore.requestReview(in:) is Swift-only; this is its Objective-C
-    // equivalent and still works. iOS decides whether a prompt actually shows.
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Wdeprecated-declarations"
-    [SKStoreReviewController requestReviewInScene:scene];
-#pragma clang diagnostic pop
+    // Open the App Store's write-review page, not SKStoreReviewController: that
+    // one is a silent no-op in TestFlight, after 3 prompts a year, or when the
+    // user turned prompts off, and Apple says not to call it from a button.
+    NSURL *url = [NSURL URLWithString:@"https://apps.apple.com/app/id6807180588?action=write-review"];
+    [scene openURL:url options:nil completionHandler:nil];
 }
 
 #pragma mark - Navigation
