@@ -303,7 +303,9 @@ from here without your credentials.
 - [ ] **Pricing** — Apple uses fixed price points and $0.50 is not one of them;
       **$0.49** is the nearest (the floor is $0.29).
 - [ ] **Review notes** — worth writing: *"The app is fully offline and contains
-      no accounts, purchases or links. No sign-in is needed to review it."*
+      no accounts or purchases. Its only link, a grown-ups' "write a review"
+      button that opens the App Store, sits behind a parental gate (answer the
+      multiplication shown). No sign-in is needed to review it."*
 
 ---
 
