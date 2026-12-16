@@ -21,6 +21,7 @@ const ITEMS = [
   "icons",
   "robots.txt",
   "_headers",
+  "_redirects",
 ];
 
 fs.rmSync(DIST, { recursive: true, force: true });

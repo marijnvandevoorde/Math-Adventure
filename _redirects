@@ -1,0 +1,6 @@
+# The web app is retired: people get Math Adventure from the stores. Every URL
+# on this domain goes to the project page; the privacy URL keeps its own target
+# because the store listings link it. First match wins.
+/privacy.html https://www.small-victories.co/projects/math-adventure/privacy 301
+/privacy https://www.small-victories.co/projects/math-adventure/privacy 301
+/* https://www.small-victories.co/projects/math-adventure 301
