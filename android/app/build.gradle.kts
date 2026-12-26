@@ -14,7 +14,7 @@ val hasSigning = keystoreProps.getProperty("storeFile") != null
 
 android {
     namespace = "co.smallvictories.rekenavontuur"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         // Must match the Play Console listing exactly, and is permanent once
